@@ -448,7 +448,3 @@ Example:
 ```
 int resultcode = swapi_showmsgbox();
 ```
-
-## Note:
-
-Right now you can only display 1 window at a time. Maybe this will be fixed in future updates. 
