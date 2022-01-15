@@ -1,7 +1,3 @@
-# SimpleWinAPI Wiki
-
-## API Docs
-
 ### Window
 
 #### Initializing the API
