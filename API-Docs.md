@@ -259,7 +259,7 @@ swapi_addbselement(hwnd, "", 10, 10, 100, 20);
 #### Showing an element
 
 ```
-HWND swapi_showbselement(char *type);
+HWND swapi_showbselement(char *type, LPCWSTR path);
 ```
 
 | Parameter   | Type       | Description                                   |
