@@ -265,11 +265,15 @@ HWND swapi_showbselement(char *type, LPCWSTR path);
 | Parameter   | Type       | Description                                   |
 | :---------- | :--------- | :------------------------------------------ |
 | `type`      | `char *` | Put here the type of the element. |
+| `path`      | `LPCWSTR` | Put here the path of the element (if the element requires a path for ex. image). |
 
 Types of elements:
 
 - button
 - textfield
+- image
+
+If you are using an image, it has to be a bitmap
 
 Returns:
 
@@ -279,6 +283,12 @@ Example:
 
 ```
 HWND btnhwnd = swapi_showbselement("button");
+```
+
+Image example:
+
+```
+HWND btnhwnd = swapi_showbselement("image", L"image.bmp");
 ```
 
 #### Destroying an element
