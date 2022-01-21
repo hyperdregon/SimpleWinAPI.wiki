@@ -1,4 +1,4 @@
-Welcome to the SimpleWinAPI wiki!
+**Welcome to the SimpleWinAPI wiki!**
 
 To learn how to compile your project, and use this library, refer to the Start page.
 
